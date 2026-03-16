@@ -1,5 +1,5 @@
 # LLaMA Lead Categorization & Chatbot
-
+This project is part of my backend engineering portfolio.
 This project uses **LLaMA 2 (Meta)** to classify leads & provide chatbot responses.
 
 ## Features
