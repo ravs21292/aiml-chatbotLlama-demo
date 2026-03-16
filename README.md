@@ -1,5 +1,6 @@
 # LLaMA Lead Categorization & Chatbot
-This project is part of my backend engineering portfolio.
+This project is part of my backend engineering portfolio. The backend architecture, API design, and implementation were designed and built by me while exploring and learning core backend development concepts.
+
 This project uses **LLaMA 2 (Meta)** to classify leads & provide chatbot responses.
 
 ## Features
